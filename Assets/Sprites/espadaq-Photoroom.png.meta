@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: d9601f7e883db6242b2e3f756e2bc97d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8839312367966076856
+    second: espadaq-Photoroom_0
+  - first:
+      213: -7022267919450112054
+    second: espadaq-Photoroom_1
+  - first:
+      213: 1539313728498992878
+    second: espadaq-Photoroom_2
+  - first:
+      213: 4997115294846627724
+    second: espadaq-Photoroom_3
+  - first:
+      213: 4969405154569034915
+    second: espadaq-Photoroom_4
+  - first:
+      213: -6903571418183404383
+    second: espadaq-Photoroom_5
+  - first:
+      213: 7931645632900402652
+    second: espadaq-Photoroom_6
+  - first:
+      213: 1817014928212806459
+    second: espadaq-Photoroom_7
+  - first:
+      213: -1396930326934085334
+    second: espadaq-Photoroom_8
+  - first:
+      213: 2254021825971405685
+    second: espadaq-Photoroom_9
+  - first:
+      213: 4740470064546308016
+    second: espadaq-Photoroom_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: espadaq-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 0
+        width: 171
+        height: 260
+      alignment: 9
+      pivot: {x: 0.619393, y: 0.44563743}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8404aa8eb34745580800000000000000
+      internalID: -8839312367966076856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espadaq-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 0
+        width: 239
+        height: 261
+      alignment: 9
+      pivot: {x: 0.5459977, y: 0.5240682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acffd876884eb8e90800000000000000
+      internalID: -7022267919450112054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espadaq-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 1
+        width: 255
+        height: 263
+      alignment: 9
+      pivot: {x: 0.70323867, y: 0.5417995}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee680113eadbc5510800000000000000
+      internalID: 1539313728498992878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espadaq-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 0
+        width: 381
+        height: 263
+      alignment: 9
+      pivot: {x: 0.3392435, y: 0.5059712}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f210382e1595540800000000000000
+      internalID: 4997115294846627724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espadaq-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 249
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac1517b8afd6f440800000000000000
+      internalID: 4969405154569034915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espadaq-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 252
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a473a13f569130a0800000000000000
+      internalID: -6903571418183404383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espadaq-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 245
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd8e41fdadd21e60800000000000000
+      internalID: 7931645632900402652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espadaq-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 0
+        width: 407
+        height: 266
+      alignment: 9
+      pivot: {x: 0.33407825, y: 0.51180804}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bc4b34375573910800000000000000
+      internalID: 1817014928212806459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espadaq-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 178
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21af17d44b1d9ce0800000000000000
+      internalID: -1396930326934085334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espadaq-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 107
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573c00d88e4e74f10800000000000000
+      internalID: 2254021825971405685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espadaq-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 92
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfd7a9586889c140800000000000000
+      internalID: 4740470064546308016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cb5fb70186ec467498bc9bd0b32f2c3b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      espadaq-Photoroom_0: -8839312367966076856
+      espadaq-Photoroom_1: -7022267919450112054
+      espadaq-Photoroom_10: 4740470064546308016
+      espadaq-Photoroom_2: 1539313728498992878
+      espadaq-Photoroom_3: 4997115294846627724
+      espadaq-Photoroom_4: 4969405154569034915
+      espadaq-Photoroom_5: -6903571418183404383
+      espadaq-Photoroom_6: 7931645632900402652
+      espadaq-Photoroom_7: 1817014928212806459
+      espadaq-Photoroom_8: -1396930326934085334
+      espadaq-Photoroom_9: 2254021825971405685
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

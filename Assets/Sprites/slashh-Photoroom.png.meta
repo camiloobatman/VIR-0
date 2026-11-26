@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: b1428cf0cf31e9e4db915aade808dd6e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2310695248915562360
+    second: slashh-Photoroom_0
+  - first:
+      213: 4781548269492592307
+    second: slashh-Photoroom_1
+  - first:
+      213: 9170414883692455680
+    second: slashh-Photoroom_2
+  - first:
+      213: -5668416107479432843
+    second: slashh-Photoroom_3
+  - first:
+      213: -9011303253122323144
+    second: slashh-Photoroom_4
+  - first:
+      213: 4044841639234611011
+    second: slashh-Photoroom_5
+  - first:
+      213: 5240965605600364728
+    second: slashh-Photoroom_6
+  - first:
+      213: 1595763287077784525
+    second: slashh-Photoroom_7
+  - first:
+      213: 7936592533063180418
+    second: slashh-Photoroom_8
+  - first:
+      213: -4811764174573298641
+    second: slashh-Photoroom_9
+  - first:
+      213: 7060477828717652732
+    second: slashh-Photoroom_10
+  - first:
+      213: 7454671123408916221
+    second: slashh-Photoroom_11
+  - first:
+      213: -1174339298805618780
+    second: slashh-Photoroom_12
+  - first:
+      213: -632771322094755707
+    second: slashh-Photoroom_13
+  - first:
+      213: 4235756235323790386
+    second: slashh-Photoroom_14
+  - first:
+      213: -3540258305208690351
+    second: slashh-Photoroom_15
+  - first:
+      213: -8514728411560965104
+    second: slashh-Photoroom_16
+  - first:
+      213: -4260969649063054738
+    second: slashh-Photoroom_17
+  - first:
+      213: -421509586743089048
+    second: slashh-Photoroom_18
+  - first:
+      213: 1700768755601148476
+    second: slashh-Photoroom_19
+  - first:
+      213: 5841238970341925863
+    second: slashh-Photoroom_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: slashh-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 192
+        height: 260
+      alignment: 9
+      pivot: {x: 0.6099333, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8808438e9e2ceefd0800000000000000
+      internalID: -2310695248915562360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 0
+        width: 239
+        height: 266
+      alignment: 9
+      pivot: {x: 0.67032105, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be5d7f31d87b5240800000000000000
+      internalID: 4781548269492592307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 139
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007a171ffbbd34f70800000000000000
+      internalID: 9170414883692455680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 130
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5710692359db551b0800000000000000
+      internalID: -5668416107479432843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 0
+        width: 385
+        height: 252
+      alignment: 9
+      pivot: {x: 0.80544764, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d625a6f6b61f280800000000000000
+      internalID: -9011303253122323144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 0
+        width: 424
+        height: 256
+      alignment: 9
+      pivot: {x: 0.81646645, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347a9475a0a222830800000000000000
+      internalID: 4044841639234611011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 100
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b889d15376abb840800000000000000
+      internalID: 5240965605600364728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 100
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb81ef314a452610800000000000000
+      internalID: 1595763287077784525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 102
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280af34ebd0742e60800000000000000
+      internalID: 7936592533063180418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 95
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c9b9f1afd293db0800000000000000
+      internalID: -4811764174573298641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 83
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfaac3d5d2bdbf160800000000000000
+      internalID: 7060477828717652732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 57
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe8624e3ef447760800000000000000
+      internalID: 7454671123408916221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 65
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7e8e031a8e3bfe0800000000000000
+      internalID: -1174339298805618780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 65
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580ec7ac5d1f737f0800000000000000
+      internalID: -632771322094755707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 65
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234de91aadd68ca30800000000000000
+      internalID: 4235756235323790386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_15
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 65
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159d8e814d97edec0800000000000000
+      internalID: -3540258305208690351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_16
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 38
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c8bf56f9b95d980800000000000000
+      internalID: -8514728411560965104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_17
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 37
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6230e40eaefdd4c0800000000000000
+      internalID: -4260969649063054738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_18
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 34
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868a1cc934f762af0800000000000000
+      internalID: -421509586743089048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_19
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 33
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a80b21c285a9710800000000000000
+      internalID: 1700768755601148476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slashh-Photoroom_20
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 18
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3266335ef301150800000000000000
+      internalID: 5841238970341925863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5b9089ec96c8ff04ebd82d74348490fa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      slashh-Photoroom_0: -2310695248915562360
+      slashh-Photoroom_1: 4781548269492592307
+      slashh-Photoroom_10: 7060477828717652732
+      slashh-Photoroom_11: 7454671123408916221
+      slashh-Photoroom_12: -1174339298805618780
+      slashh-Photoroom_13: -632771322094755707
+      slashh-Photoroom_14: 4235756235323790386
+      slashh-Photoroom_15: -3540258305208690351
+      slashh-Photoroom_16: -8514728411560965104
+      slashh-Photoroom_17: -4260969649063054738
+      slashh-Photoroom_18: -421509586743089048
+      slashh-Photoroom_19: 1700768755601148476
+      slashh-Photoroom_2: 9170414883692455680
+      slashh-Photoroom_20: 5841238970341925863
+      slashh-Photoroom_3: -5668416107479432843
+      slashh-Photoroom_4: -9011303253122323144
+      slashh-Photoroom_5: 4044841639234611011
+      slashh-Photoroom_6: 5240965605600364728
+      slashh-Photoroom_7: 1595763287077784525
+      slashh-Photoroom_8: 7936592533063180418
+      slashh-Photoroom_9: -4811764174573298641
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

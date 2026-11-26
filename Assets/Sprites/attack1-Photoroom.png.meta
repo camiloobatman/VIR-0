@@ -1,0 +1,325 @@
+fileFormatVersion: 2
+guid: c49c1b5086e5c4f45b76dd55b736b03e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7881726098446303205
+    second: attack1-Photoroom_0
+  - first:
+      213: 6225311964086042393
+    second: attack1-Photoroom_1
+  - first:
+      213: -4058162921238565166
+    second: attack1-Photoroom_2
+  - first:
+      213: 4187582657575122870
+    second: attack1-Photoroom_3
+  - first:
+      213: -5245980136587518566
+    second: attack1-Photoroom_4
+  - first:
+      213: -4873393591349567067
+    second: attack1-Photoroom_5
+  - first:
+      213: 8542326644738963144
+    second: attack1-Photoroom_6
+  - first:
+      213: -3759805945545219409
+    second: attack1-Photoroom_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: attack1-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 222
+        height: 266
+      alignment: 9
+      pivot: {x: 0.6827799, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10ce256fdb7e9290800000000000000
+      internalID: -7881726098446303205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack1-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 0
+        width: 253
+        height: 259
+      alignment: 9
+      pivot: {x: 0.5641535, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f765b8f30c46650800000000000000
+      internalID: 6225311964086042393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack1-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 0
+        width: 296
+        height: 264
+      alignment: 9
+      pivot: {x: 0.6782105, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dee9eef2528ea7c0800000000000000
+      internalID: -4058162921238565166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack1-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 0
+        width: 296
+        height: 264
+      alignment: 9
+      pivot: {x: 0.6713562, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7f9548d384d1a30800000000000000
+      internalID: 4187582657575122870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack1-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 0
+        width: 421
+        height: 265
+      alignment: 9
+      pivot: {x: 0.3409682, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d12f33cd88237b0800000000000000
+      internalID: -5245980136587518566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack1-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 252
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1a1f8595a3e5cb0800000000000000
+      internalID: -4873393591349567067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack1-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 254
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6350ff2d07c8670800000000000000
+      internalID: 8542326644738963144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack1-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 0
+        width: 410
+        height: 266
+      alignment: 9
+      pivot: {x: 0.3861858, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2206fa96c72dbc0800000000000000
+      internalID: -3759805945545219409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 09a8ba50939fee5409343741e0b4b379
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      attack1-Photoroom_0: -7881726098446303205
+      attack1-Photoroom_1: 6225311964086042393
+      attack1-Photoroom_2: -4058162921238565166
+      attack1-Photoroom_3: 4187582657575122870
+      attack1-Photoroom_4: -5245980136587518566
+      attack1-Photoroom_5: -4873393591349567067
+      attack1-Photoroom_6: 8542326644738963144
+      attack1-Photoroom_7: -3759805945545219409
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Undefined
+  - Ground
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Enemy
+  - Projectile
+  - UI
+  - Player
+  - Background
+  - asteroide
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 1037174193
+    locked: 0
+  - name: UI
+    uniqueID: 2918729705
+    locked: 0
+  - name: Ground
+    uniqueID: 3178432773
+    locked: 0
+  - name: Background
+    uniqueID: 2332398319
+    locked: 0
+  m_RenderingLayers:
+  - Default

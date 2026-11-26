@@ -1,0 +1,214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\camil\\VIR-0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|C:\\Users\\camil\\VIR-0\\assets\\scripts\\projectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\projectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|c:\\users\\camil\\vir-0\\assets\\scripts\\zeppelinizquierdaderecha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\zeppelinizquierdaderecha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|C:\\Users\\camil\\VIR-0\\assets\\scripts\\movimientoasteroide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\movimientoasteroide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|C:\\Users\\camil\\VIR-0\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|C:\\Users\\camil\\VIR-0\\assets\\scripts\\barravida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\barravida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|C:\\Users\\camil\\VIR-0\\assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|C:\\Users\\camil\\VIR-0\\assets\\scripts\\paquetedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\paquetedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|C:\\Users\\camil\\VIR-0\\assets\\scripts\\parallax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\parallax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|C:\\Users\\camil\\VIR-0\\assets\\scripts\\levelloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\levelloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|C:\\Users\\camil\\VIR-0\\assets\\scripts\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|C:\\Users\\camil\\VIR-0\\assets\\scripts\\enemypatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemypatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|C:\\Users\\camil\\VIR-0\\assets\\scripts\\playercontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3723BB5-4B8D-0DA8-01C7-C582D0DF8892}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ZeppelinIzquierdaDerecha.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\ZeppelinIzquierdaDerecha.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ZeppelinIzquierdaDerecha.cs",
+              "ToolTip": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\ZeppelinIzquierdaDerecha.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ZeppelinIzquierdaDerecha.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T18:46:02.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovimientoAsteroide.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\MovimientoAsteroide.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MovimientoAsteroide.cs",
+              "ToolTip": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\MovimientoAsteroide.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MovimientoAsteroide.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T16:56:22.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BarraVida.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\BarraVida.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BarraVida.cs",
+              "ToolTip": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\BarraVida.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BarraVida.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T18:53:03.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MenuPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\MenuPrincipal.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\MenuPrincipal.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MenuPrincipal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T17:22:42.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LevelLoader.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\LevelLoader.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LevelLoader.cs",
+              "ToolTip": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\LevelLoader.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LevelLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T20:25:58.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T16:05:34.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaqueteDatos.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\PaqueteDatos.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PaqueteDatos.cs",
+              "ToolTip": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\PaqueteDatos.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PaqueteDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T16:04:08.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Parallax.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\Parallax.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Parallax.cs",
+              "ToolTip": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\Parallax.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Parallax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T01:21:27.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Projectile.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\Projectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Projectile.cs",
+              "ToolTip": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\Projectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Projectile.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T20:06:57.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EnemyPatrol.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\EnemyPatrol.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyPatrol.cs",
+              "ToolTip": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\EnemyPatrol.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyPatrol.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAiwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T19:46:53.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PlayerControls.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\PlayerControls.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerControls.cs",
+              "ToolTip": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\PlayerControls.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerControls.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T23:44:40.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player.cs",
+              "ToolTip": "C:\\Users\\camil\\VIR-0\\Assets\\Scripts\\Player.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player.cs",
+              "ViewState": "AgIAADoDAAAAAAAAAAAwwFUDAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T06:14:42.652Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
